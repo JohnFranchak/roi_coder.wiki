@@ -1,4 +1,4 @@
-# Preparing your files
+## Preparing your files
 
 The software reads a single directory of sequential .jpg files using one of the following naming schemes:  
 `1.jpg` OR `***_1.jpg`    
